@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- ソーシャル共有用メタタグ。公開前に内容を埋めてください -->
+  <meta name="description" content="Camera Optimization for Humans and Machines - A research project on jointly optimizing camera imaging pipelines for both human perception and machine vision tasks">
+  <meta property="og:title" content="Camera Optimization for Humans and Machines"/>
+  <meta property="og:description" content="A research project that compiles a series of papers on optimizing camera parameters and image signal processing for both human viewing quality and downstream machine vision performance"/>
+  <meta property="og:url" content="https://033labcodes.github.io/Camera-Optimization-for-Humans-and-Machines/"/>
+
+  <meta name="icon-pen" content="static/images/favicon.svg">
+  <!-- バナー画像。推奨サイズ 1200x630 -->
+  <meta property="og:image" content="static/images/figure3.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+  <meta name="twitter:title" content="Camera Optimization for Humans and Machines">
+  <meta name="twitter:description" content="Camera Optimization for Humans and Machines - A research project on jointly optimizing camera imaging pipelines for both human perception and machine vision tasks">
+  <!-- バナー画像。推奨サイズ 1200x600 -->
+  <meta name="twitter:image" content="static/images/figure3.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- 論文インデックス用キーワード -->
+  <meta name="keywords" content="camera optimization, image signal processing, ISP, machine vision, human perception, computational photography, computer vision">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Camera Optimization for Humans and Machines</title>
+  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+  <!-- ===================== Hero（プロジェクト全体） ===================== -->
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">Camera Optimization for Humans and Machines</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://033lab.org/" target="_blank" class="paper-title-link">
+                  <span class="icon-text">
+                    <span>033 Laboratory</span>
+                    <span class="icon">
+                      <i class="fas fa-external-link-alt"></i>
+                    </span>
+                  </span>
+                </a>, Tokyo Denki University
+              </span>
+              <br>
+              <span class="author-block">
+                <a href="https://www.vip.sc.eng.isct.ac.jp/" target="_blank" class="paper-title-link">
+                  <span class="icon-text">
+                    <span>Vision and Image Processing Lab.</span>
+                    <span class="icon">
+                      <i class="fas fa-external-link-alt"></i>
+                    </span>
+                  </span>
+                </a>, Institute of Science Tokyo
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="paper-divider">
+
+  <!-- ===================== Research Papers ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+
+      <!-- ===== Paper 1 ===== -->
+      <div class="columns is-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">
+            <a href="https://033labcodes.github.io/wacv26_jointopt_camera_model-project_page/" target="_blank" class="paper-title-link">
+              <span class="icon-text">
+                <span>Joint Optimization of Camera Model and Deep Neural Network for Image Recognition</span>
+                <span class="icon">
+                  <i class="fas fa-external-link-alt"></i>
+                </span>
+              </span>
+            </a>
+          </h2>
+          <div class="content has-text-justified">
+            <p>
+              In this paper, we propose joint optimization of a camera model and a deep neural network (DNN) for image classification and object detection tasks. The camera model consists of an image sensor model parameterized by the camera spectral sensitivity (CSS) and an image signal processing (ISP) model. We assume the camera model is composed of a three-sensor imager without a demosaicing process and an ISP with simple color correction and gamma correction. The DNNs then classify or detect objects. A key contribution of this paper is the joint optimization of not only the ISP model and DNN but also the image sensor model. For stable joint optimization, we have implemented a fully differentiable camera model. Therefore, we can jointly optimize the camera model and the DNN. Experimental comparisons with the flower and leaf datasets show that our approach outperforms existing approaches. Furthermore, we demonstrate that our approach is also effective for the object detection task.
+            </p>
+          </div>
+          <div class="publication-links">
+            <span class="link-block">
+              <a href="https://openaccess.thecvf.com/content/WACV2026/papers/Noboru_Joint_Optimization_of_Camera_Model_and_Deep_Neural_Network_for_WACV_2026_paper.pdf" target="_blank"
+              class="external-link button is-normal is-rounded is-dark">
+              <span class="icon">
+                <i class="fas fa-file-pdf"></i>
+              </span>
+              <span>Paper</span>
+            </a>
+          </span>
+          <span class="link-block">
+            <a href="https://github.com/033labcodes/wacv26_jointopt_camera_model" target="_blank"
+            class="external-link button is-normal is-rounded is-dark">
+            <span class="icon">
+              <i class="fab fa-github"></i>
+            </span>
+            <span>Code</span>
+          </a>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paper 1 図カルーセル -->
+  <div class="columns is-centered">
+    <div class="column is-four-fifths">
+      <div id="paper1-carousel" class="carousel results-carousel">
+        <div class="item">
+          <div class="image-container">
+            <img src="static/images/figure1.png" alt="Paper 1 Figure 1"/>
+          </div>
+          <h2 class="subtitle">
+            Three optimization approaches for image classification.
+          </h2>
+        </div>
+        <div class="item">
+          <div class="image-container">
+            <img src="static/images/figure3.png" alt="Paper 1 Figure 3"/>
+          </div>
+          <h2 class="subtitle">
+            Visual comparison of images generated by different camera models.
+          </h2>
+        </div>
+        <div class="item">
+          <div class="image-container">
+            <img src="static/images/table1.png" alt="Paper 1 Table 1"/>
+          </div>
+          <h2 class="subtitle">
+            Classification accuracy on the leaf dataset across different camera models and optimization methods, where values represent average ± standard deviation. Bold and underlined values indicate the best and second-best results, respectively.
+          </h2>
+        </div>
+        <div class="item">
+          <div class="image-container">
+            <img src="static/images/table2.png" alt="Paper 1 Table 2"/>
+          </div>
+          <h2 class="subtitle">
+            Ablation study on the contribution of optimizing the CSS, the CCM, the gamma correction, and the network model of ResNet-18 with the leaf dataset. Bold and underlined values indicate the best and second-best results, respectively.
+          </h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="paper-divider">
+<!--
+  ===== 論文を追加する場合 =====
+  上の「Paper N」ブロック（タイトル+概要+リンク の columns、および 図カルーセル の columns）を
+  そのまま複製し、カルーセルの id="paperN-carousel" を一意な値（例: paper4-carousel）に変更してください。
+  ブロックの前に <hr class="paper-divider"> を入れると区切り線が表示されます。
+-->
+
+</body>
+</html>
