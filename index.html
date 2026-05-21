@@ -101,6 +101,10 @@
               </span>
             </a>
           </h2>
+          <p class="publication-venue" style="margin-bottom: 1.25rem;">
+            <span class="tag is-dark is-medium">WACV 2026</span>
+            <span style="margin-left: 0.5rem;">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2026</span>
+          </p>
           <div class="content has-text-justified">
             <p>
               In this paper, we propose joint optimization of a camera model and a deep neural network (DNN) for image classification and object detection tasks. The camera model consists of an image sensor model parameterized by the camera spectral sensitivity (CSS) and an image signal processing (ISP) model. We assume the camera model is composed of a three-sensor imager without a demosaicing process and an ISP with simple color correction and gamma correction. The DNNs then classify or detect objects. A key contribution of this paper is the joint optimization of not only the ISP model and DNN but also the image sensor model. For stable joint optimization, we have implemented a fully differentiable camera model. Therefore, we can jointly optimize the camera model and the DNN. Experimental comparisons with the flower and leaf datasets show that our approach outperforms existing approaches. Furthermore, we demonstrate that our approach is also effective for the object detection task.
@@ -172,7 +176,7 @@
   <hr class="paper-divider">
 <!--
   ===== 論文を追加する場合 =====
-  上の「Paper N」ブロック（タイトル+概要+リンク の columns、および 図カルーセル の columns）を
+  上の「Paper N」ブロック（タイトル+venue+概要+リンク の columns、および 図カルーセル の columns）を
   そのまま複製し、カルーセルの id="paperN-carousel" を一意な値（例: paper4-carousel）に変更してください。
   ブロックの前に <hr class="paper-divider"> を入れると区切り線が表示されます。
 -->
